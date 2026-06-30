@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[oc]
+.venv/
+*.egg-info
+dist/
+wheels/
+
+# .NET
+bin/
+obj/
+*.user
+
+# Java / Maven
+target/
+*.class
+
+# IDE - JetBrains / Rider (project-level workspace files)
+**/.idea/workspace.xml
+**/.idea/shelf/
+**/.idea/httpRequests/
+**/.idea/dataSources/
+**/.idea/dataSources.local.xml
+
+# VS Code
+.vscode/
